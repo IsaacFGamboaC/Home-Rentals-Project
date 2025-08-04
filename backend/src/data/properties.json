@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Modern Miami Villa",
+    "address": "Ocean Drive 123, Miami Beach, Florida",
+    "coordinates": { 
+      "lat": 25.7617, 
+      "lon": -80.1918 
+    },
+    "description": "Spectacular modern villa facing the ocean in Miami Beach. Contemporary design with panoramic ocean views, private pool, spacious terrace and all luxury amenities. Perfect for exclusive vacations.",
+    "price": 2500,
+    "currency": "month",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 200,
+    "image": "miami-house-rental.webp",
+    "amenities": ["WiFi", "Air Conditioning", "Private Pool", "Ocean View", "Terrace", "Parking"],
+    "available": true,
+    "rating": 4.9,
+    "reviews": 45
+  },
+  {
+    "id": 2,
+    "name": "Modern Barcelona Apartment",
+    "address": "Passeig de Gràcia 85, Barcelona, Spain",
+    "coordinates": { 
+      "lat": 41.3851, 
+      "lon": 2.1734 
+    },
+    "description": "Elegant modern apartment in the heart of Barcelona. Prime location on Passeig de Gràcia, close to the best shops and restaurants. Contemporary design with all modern amenities.",
+    "price": 1200,
+    "currency": "month",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 90,
+        "image": "barcelona-apartment.jpg",
+    "amenities": ["WiFi", "Air Conditioning", "Balcony", "Near Metro", "Modern Kitchen"],
+    "available": true,
+    "rating": 4.7,
+    "reviews": 32
+  },
+  {
+    "id": 3,
+    "name": "Mediterranean Valencia House",
+    "address": "Beach Avenue 45, Valencia, Spain",
+    "coordinates": { 
+      "lat": 39.4699, 
+      "lon": -0.3763 
+    },
+    "description": "Beautiful Mediterranean house 5 minutes from Valencia beach. Traditional architecture with private garden, terrace with barbecue and design that combines classic with modern.",
+    "price": 950,
+    "currency": "month",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 140,
+    "image": "valencia-house.jpg",
+    "amenities": ["WiFi", "Private Garden", "Barbecue", "Near Beach", "Parking", "Terrace"],
+    "available": true,
+    "rating": 4.8,
+    "reviews": 28
+  },
+  {
+    "id": 4,
+    "name": "Historic Seville Apartment",
+    "address": "Sierpes Street 12, Seville, Spain",
+    "coordinates": { 
+      "lat": 37.3886, 
+      "lon": -5.9953 
+    },
+    "description": "Authentic Sevillian apartment in the historic center, steps from the Cathedral and Alcázar. Preserves Andalusian charm with traditional courtyards and all modern amenities.",
+    "price": 800,
+    "currency": "month",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "area": 85,
+    "image": "sevilla-apartment.jpg",
+    "amenities": ["WiFi", "Andalusian Courtyard", "Historic Center", "Air Conditioning", "Equipped Kitchen"],
+    "available": false,
+    "rating": 4.6,
+    "reviews": 19
+  },
+  {
+    "id": 5,
+    "name": "Industrial Bilbao Loft",
+    "address": "Gran Vía 28, Bilbao, Spain",
+    "coordinates": { 
+      "lat": 43.2627, 
+      "lon": -2.9253 
+    },
+    "description": "Modern industrial-style loft in downtown Bilbao, near the Guggenheim Museum. High ceilings, large windows, minimalist design and all amenities for a unique stay.",
+    "price": 1400,
+    "currency": "month",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 80,
+    "image": "bilbao-loft.jpg",
+    "amenities": ["WiFi", "Industrial Design", "City Center", "Near Guggenheim", "High Ceilings", "Large Windows"],
+    "available": true,
+    "rating": 4.5,
+    "reviews": 23
+  }
+]
